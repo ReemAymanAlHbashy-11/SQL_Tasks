@@ -14,8 +14,8 @@ main
 
 | Branch | Files | Script | Write-up |
 |---|---|---|---|
-| 🧩 `SQL_Views` | 3 | `Views.sql`, 356 lines | `Database_Views.pdf`, 11 pages |
-| 🔎 `SubQueries_CTEs` | 3 | `Sub_CTEs.sql`, 135 lines | `SQL_Subqueries_CTEs.pdf`, 10 pages |
+| 🧩 `SQL_Views` | 2 | `Views.sql`, 356 lines | `Database_Views.pdf`, 11 pages |
+| 🔎 `SubQueries_CTEs` | 2 | `Sub_CTEs.sql`, 135 lines | `SQL_Subqueries_CTEs.pdf`, 10 pages |
 
 Three files per branch 📁: the script, the PDF, and a README. `main` holds this README and nothing else, so it stays the map 🗺️ rather than a copy of the work.
 
